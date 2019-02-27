@@ -1,3 +1,5 @@
+![Walkthrough](https://raw.githubusercontent.com/MoveUpwards/Sejima/master/Screenshots/Walkthrough.png)
+
 Create a view controller and add the component in your storyboard and add the following code.
 
 ```swift
